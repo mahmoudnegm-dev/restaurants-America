@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery - Fresh Foods</title>
+  <meta name="description" content="Photos of the dishes, the kitchen and the dining room at Fresh Foods.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <meta property="og:title" content="Gallery - Fresh Foods">
+  <meta property="og:description" content="Photos of the dishes, the kitchen and the dining room at Fresh Foods.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/main_img.png">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Fresh Foods home">
+      <img src="images/logo.svg" alt="Fresh Foods logo" width="44" height="44">
+      <span class="brand-text">Fresh<em>Foods</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" class="is-active">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+201005824568" aria-label="Call the restaurant">
+        <i class="fa-solid fa-phone"></i><span>0100 582 4568</span>
+      </a>
+      <button class="cart-button" type="button" data-cart-open aria-label="Open your order">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" data-cart-count data-empty="true">0</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Gallery</span>
+      <h1>Inside the <span class="highlight">kitchen</span></h1>
+      <p>Plates, ingredients and the room. Click any photo to open it full size.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="gallery-grid">
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Plated starter">
+          <img src="images/gallary_1.jpg" alt="Plated starter" loading="eager">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Fresh ingredients">
+          <img src="images/gallary_2.jpg" alt="Fresh ingredients" loading="eager">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Finished plate">
+          <img src="images/gallary_3.jpg" alt="Finished plate" loading="eager">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Grill station">
+          <img src="images/gallary_4.jpg" alt="Grill station" loading="eager">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Table service">
+          <img src="images/gallary_5.jpg" alt="Table service" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Dining room">
+          <img src="images/gallary_6.jpg" alt="Dining room" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Classic cheeseburger">
+          <img src="images/buger.jpg" alt="Classic cheeseburger" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Margherita pizza">
+          <img src="images/pizza.jpg" alt="Margherita pizza" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Creamy alfredo pasta">
+          <img src="images/pasta.jpg" alt="Creamy alfredo pasta" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Chicken biryani">
+          <img src="images/biryani.webp" alt="Chicken biryani" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Chocolate lava cake">
+          <img src="images/cake.jpg" alt="Chocolate lava cake" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-item aria-label="Open Fresh orange juice">
+          <img src="images/juse.jpg" alt="Fresh orange juice" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-prev" type="button" data-lightbox-prev aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+    <img src="images/gallary_1.jpg" alt="Gallery photo">
+    <button class="lightbox-next" type="button" data-lightbox-next aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Fresh Foods logo" width="40" height="40">
+        <span class="brand-text">Fresh<em>Foods</em></span>
+      </a>
+      <p>Fresh ingredients, generous plates and a kitchen that never cuts corners. Dine in, take away or order delivery.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/201005824568" aria-label="WhatsApp" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:Mahmoud.Mohammed.24117@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+201005824568" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer-list">
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-clock"></i><span>Mon - Thu: 11:00 - 23:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Fri - Sat: 11:00 - 00:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Sunday: 12:00 - 22:00</span></li>
+        <li><i class="fa-solid fa-moped"></i><span>Delivery until 30 minutes before closing</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-location-dot"></i><span>128 Hudson Street, New York, NY 10013</span></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201005824568">0100 582 4568</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201095102728">0109 510 2728</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:Mahmoud.Mohammed.24117@gmail.com">Mahmoud.Mohammed.24117@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span data-year>2026</span> Fresh Foods. All rights reserved.</p>
+    <p>Designed by <a href="https://wa.me/201005824568" target="_blank" rel="noopener">Eng. Mahmoud Negm</a></p>
+  </div>
+</footer>
+
+  <script src="js/api.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</body>
+</html>

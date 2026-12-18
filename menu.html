@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu - Fresh Foods</title>
+  <meta name="description" content="The full Fresh Foods menu: starters, burgers, pizza and pasta, main courses, desserts and drinks. Order online for delivery or pickup.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <meta property="og:title" content="Menu - Fresh Foods">
+  <meta property="og:description" content="The full Fresh Foods menu: starters, burgers, pizza and pasta, main courses, desserts and drinks. Order online for delivery or pickup.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/main_img.png">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Fresh Foods home">
+      <img src="images/logo.svg" alt="Fresh Foods logo" width="44" height="44">
+      <span class="brand-text">Fresh<em>Foods</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="is-active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+201005824568" aria-label="Call the restaurant">
+        <i class="fa-solid fa-phone"></i><span>0100 582 4568</span>
+      </a>
+      <button class="cart-button" type="button" data-cart-open aria-label="Open your order">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" data-cart-count data-empty="true">0</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Our menu</span>
+      <h1>Everything on the <span class="highlight">menu</span></h1>
+      <p>Five sections, cooked to order. Add dishes to your cart and check out for delivery or pickup. Prices are in US dollars and include our kitchen's standard portions.</p>
+    </div>
+  </section>
+
+  <div class="menu-toolbar">
+    <div class="container toolbar-inner">
+      <div class="category-tabs" data-category-tabs role="tablist" aria-label="Menu categories"></div>
+      <div class="menu-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" placeholder="Search dishes" aria-label="Search the menu" data-menu-search>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container">
+      <p class="form-note" data-static-note hidden>
+        Preview mode: this page is showing a static snapshot of the menu because the ordering API is not running.
+        Start the server with <strong>npm start</strong> to place real orders.
+      </p>
+      <div data-menu-list>
+        <p class="empty-state">Loading the menu...</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Something for a group?</h2>
+        <p>Ordering for the office or a birthday? Call us and we will put a larger order together, with everything timed to arrive at once.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="tel:+201005824568">Call 0100 582 4568</a>
+          <a class="btn btn-ghost" href="reservations.html">Book a table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Fresh Foods logo" width="40" height="40">
+        <span class="brand-text">Fresh<em>Foods</em></span>
+      </a>
+      <p>Fresh ingredients, generous plates and a kitchen that never cuts corners. Dine in, take away or order delivery.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/201005824568" aria-label="WhatsApp" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:Mahmoud.Mohammed.24117@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+201005824568" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer-list">
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-clock"></i><span>Mon - Thu: 11:00 - 23:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Fri - Sat: 11:00 - 00:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Sunday: 12:00 - 22:00</span></li>
+        <li><i class="fa-solid fa-moped"></i><span>Delivery until 30 minutes before closing</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-location-dot"></i><span>128 Hudson Street, New York, NY 10013</span></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201005824568">0100 582 4568</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201095102728">0109 510 2728</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:Mahmoud.Mohammed.24117@gmail.com">Mahmoud.Mohammed.24117@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span data-year>2026</span> Fresh Foods. All rights reserved.</p>
+    <p>Designed by <a href="https://wa.me/201005824568" target="_blank" rel="noopener">Eng. Mahmoud Negm</a></p>
+  </div>
+</footer>
+
+  <script src="js/dish-card.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</body>
+</html>

@@ -1,414 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fresh Foods</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="./home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh Foods - Fresh food, easy ordering</title>
+  <meta name="description" content="Fresh Foods is a neighbourhood restaurant in New York serving burgers, wood-fired pizza and slow-cooked mains. Order online or book a table.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  <meta property="og:title" content="Fresh Foods - Fresh food, easy ordering">
+  <meta property="og:description" content="Fresh Foods is a neighbourhood restaurant in New York serving burgers, wood-fired pizza and slow-cooked mains. Order online or book a table.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/main_img.png">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="nav-logo">
-            <img src="./images/logo.png" alt="Logo" width="100" height="60">
-        </div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#reviews">Review</a>
-            <a href="#order">Order</a>
-        </div>
-        <div class="nav-icons">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <i class="fa-solid fa-heart"></i>
-            <i class="fa-solid fa-cart-shopping"></i>
-        </div>
-    </nav> 
-
-    <header class="hero-section" id="home">
-        <div class="hero-content">
-            <h1 class="hero-title">Get Fresh <span class="highlight">Food</span> <br> in an Easy Way</h1>
-            <p class="hero-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus sapiente autem dolores harum maiores voluptatem omnis cumque nihil fugit velit blanditiis ratione sit quasi animi, iste provident dolorum repudiandae repellendus aperiam vitae.</p>
-            <button class="btn btn-primary">Order Now</button>
-        </div>
-        <div class="hero-image">
-            <img src="./images/main_img.png" alt="Main Dish">
-        </div>
-    </header> 
-
-    <section class="about-section" id="about">
-        <div class="about-image">
-            <img src="./images/Food-Plate.png" alt="Food Plate">
-        </div>
-        <div class="about-content">
-            <h2 class="section-title"><span class="highlight">About</span> Us</h2>
-            <h3 class="sub-title">Why Choose us?</h3>
-            <p class="about-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque adipisci at molestias iure facilis delectus accusamus deleniti in! Et placeat velit quos, repudiandae quam dolorum ea, labore, qui quo illo aut nesciunt commodi nobis eius doloremque?</p>
-            <button class="btn btn-secondary">Order Now</button>
-        </div>
-    </section> 
-
-    <section class="menu-section" id="menu">
-        <h2 class="section-heading">Our <span class="highlight">Menu</span></h2>
-        
-        <div class="menu-container">
-            <article class="menu-card">
-                <img src="./images/buger.jpg" alt="Burger">
-                <div class="menu-info">
-                    <h3 class="item-title">Burger</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article> 
-
-            <article class="menu-card">
-                <img src="./images/pasta.jpg" alt="Pasta">
-                <div class="menu-info">
-                    <h3 class="item-title">Pasta</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/lasagna.webp" alt="Lasagna">
-                <div class="menu-info">
-                    <h3 class="item-title">Lasagna</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/chocolate_Drink.jpg" alt="Drink">
-                <div class="menu-info">
-                    <h3 class="item-title">Drink</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/pizza.jpg" alt="Pizza">
-                <div class="menu-info">
-                    <h3 class="item-title">Pizza</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/Hot_dog.jpg" alt="Hot Dog">
-                <div class="menu-info">
-                    <h3 class="item-title">Burger</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/juse.jpg" alt="Juice">
-                <div class="menu-info">
-                    <h3 class="item-title">Juice</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/biryani.webp" alt="Biryani">
-                <div class="menu-info">
-                    <h3 class="item-title">Biryani</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/chocolate.jpg" alt="Chocolate">
-                <div class="menu-info">
-                    <h3 class="item-title">Chocolate</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/ice_cream.jpg" alt="Ice Cream">
-                <div class="menu-info">
-                    <h3 class="item-title">Ice Cream</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/Spanchi.jpg" alt="Spanchi">
-                <div class="menu-info">
-                    <h3 class="item-title">Spanchi</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-
-            <article class="menu-card">
-                <img src="./images/sandwich.jpg" alt="Club Sandwich">
-                <div class="menu-info">
-                    <h3 class="item-title">Club Sandwich</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ab minima ut, illum tenetur enim.</p>
-                    <h4 class="price">20$</h4>
-                    <button class="btn-menu">Order Now</button>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section class="gallery-section" id="gallery">
-        <h2 class="section-heading">Our <span class="highlight">Gallery</span></h2>
-        <div class="gallery-container">
-            <article class="gallery-item">
-                <img src="./images/gallary_1.jpg" alt="Food 1">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-            <article class="gallery-item">
-                <img src="./images/gallary_2.jpg" alt="Food 2">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-            <article class="gallery-item">
-                <img src="./images/gallary_3.jpg" alt="Food 3">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-            <article class="gallery-item">
-                <img src="./images/gallary_4.jpg" alt="Food 4">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-            <article class="gallery-item">
-                <img src="./images/gallary_5.jpg" alt="Food 5">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-            <article class="gallery-item">
-                <img src="./images/gallary_6.jpg" alt="Food 6">
-                <div class="gallery-overlay">
-                    <h3 class="gallery-title">Food</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A libero eligendi labore sit id.</p>
-                    <button class="btn-gallery">Order Now</button>   
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section class="reviews-section" id="reviews">
-        <h2 class="section-heading">Customer <span class="highlight">Review</span></h2>
-        <div class="reviews-container">
-            <article class="review-card">
-                <div class="review-img-container">
-                    <img class="review-user-img" src="./images/review_1.png" alt="User Eman">
-                </div>
-                <h3 class="review-user-name">Eman</h3>
-                <div class="stars">★★★★☆</div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias veritatis sapiente iusto impedit rem natus, consequuntur eaque error aut ipsam quis quibusdam quidem.</p>
-            </article>
-            <article class="review-card">
-                <div class="review-img-container">
-                    <img class="review-user-img" src="./images/review_2.png" alt="User Khaled">
-                </div>
-                <h3 class="review-user-name">Khaled</h3>
-                <div class="stars">★★★★☆</div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias veritatis sapiente iusto impedit rem natus, consequuntur eaque error aut ipsam quis quibusdam quidem.</p>
-            </article>
-            <article class="review-card">
-                <div class="review-img-container">
-                    <img class="review-user-img" src="./images/review_3.png" alt="User Khaled">
-                </div>
-                <h3 class="review-user-name">Khaled</h3>
-                <div class="stars">★★★★☆</div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias veritatis sapiente iusto impedit rem natus, consequuntur eaque error aut ipsam quis quibusdam quidem.</p>
-            </article>
-            <article class="review-card">
-                <div class="review-img-container">
-                    <img class="review-user-img" src="./images/review_4.png" alt="User Khaled">
-                </div>
-                <h3 class="review-user-name">Khaled</h3>
-                <div class="stars">★★★★☆</div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias veritatis sapiente iusto impedit rem natus, consequuntur eaque error aut ipsam quis quibusdam quidem.</p>
-            </article>
-        </div>
-    </section>
-    
-    <div class="order-container" id="order">
-        <h2 class="section-heading">Order <span class="highlight">Now</span></h2>
-        <div class="order-content">
-            <div class="order-image">
-                <img src="./images/order_image.png" alt="Order Presentation">
-            </div>
-            <form class="order-form">
-                <div class="form-columns">
-                    <div class="form-column">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name">
-                        </div>
-                        <div class="form-group">
-                            <label for="number">Number</label>
-                            <input type="tel" id="number" name="number" placeholder="Enter your number">
-                        </div>
-                        <div class="form-group">
-                            <label for="order-item">Your Order</label>
-                            <input type="text" id="order-item" name="order" placeholder="What do you want to order?">
-                        </div>
-                    </div>
-                    <div class="form-column">
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email">
-                        </div>
-                        <div class="form-group">
-                            <label for="howmuch">How Much</label>
-                            <input type="number" id="howmuch" name="howmuch" placeholder="Quantity">
-                        </div>
-                        <div class="form-group">
-                            <label for="address">Address</label>
-                            <textarea id="address" name="address" placeholder="Enter your address" rows="3"></textarea>
-                        </div>
-                    </div>
-                </div>
-                <button class="btn btn-submit" type="submit">Order Now</button>
-            </form>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Fresh Foods home">
+      <img src="images/logo.svg" alt="Fresh Foods logo" width="44" height="44">
+      <span class="brand-text">Fresh<em>Foods</em></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html" class="is-active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+201005824568" aria-label="Call the restaurant">
+        <i class="fa-solid fa-phone"></i><span>0100 582 4568</span>
+      </a>
+      <button class="cart-button" type="button" data-cart-open aria-label="Open your order">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" data-cart-count data-empty="true">0</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </div>
+</header>
 
-    <section class="team-section">
-        <h2 class="section-heading">Our <span class="highlight">Team</span></h2>
-        <div class="team-container">
-            <div class="team-member">
-                <img src="./images/chef1.png" alt="Chef">
-                <div class="info">
-                    <h3>Chef</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
-                    <div class="icons">
-                        <i class="fab fa-facebook-f"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </div>
-            </div>
-            <div class="team-member">
-                <img src="./images/chef2.png" alt="Chef">
-                <div class="info">
-                    <h3>Chef</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
-                    <div class="icons">
-                        <i class="fab fa-facebook-f"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </div>
-            </div>
-            <div class="team-member">
-                <img src="./images/chef3.jpg" alt="Chef">
-                <div class="info">
-                    <h3>Chef</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
-                    <div class="icons">
-                        <i class="fab fa-facebook-f"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </div>
-            </div>
-            <div class="team-member">
-                <img src="./images/chef4.jpg" alt="Chef">
-                <div class="info">
-                    <h3>Chef</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
-                    <div class="icons">
-                        <i class="fab fa-facebook-f"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </div>
-            </div>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Kitchen open today</span>
+        <h1>Get fresh <span class="highlight">food</span><br>in an easy way</h1>
+        <p class="lead">A neighbourhood kitchen in Hudson Square serving burgers, wood-fired pizza and slow-cooked mains. Order online for delivery, or book a table and let us take care of the rest.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="menu.html"><i class="fa-solid fa-bag-shopping"></i> Order online</a>
+          <a class="btn btn-outline" href="reservations.html"><i class="fa-regular fa-calendar"></i> Book a table</a>
         </div>
-    </section>
+        <div class="hero-meta">
+          <div><i class="fa-solid fa-star"></i><span>4.9 average from 1,200+ diners</span></div>
+          <div><i class="fa-solid fa-moped"></i><span>Delivery in 25 - 40 minutes</span></div>
+          <div><i class="fa-solid fa-leaf"></i><span>Fresh ingredients, daily</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="images/main_img.png" alt="Fresh Foods signature plate" width="460" height="460" fetchpriority="high">
+        <div class="hero-badge"><i class="fa-solid fa-star"></i> Chef's pick: Beef Lasagna</div>
+      </div>
+    </div>
+  </section>
 
-    <section class="footer-links-section">
-        <article class="footer-column">
-            <h3 class="footer-title">Location</h3>
-            <ul class="footer-list">
-                <li>Egypt</li>
-                <li>USA</li>
-                <li>India</li>
-                <li>Italia</li>
-                <li>France</li>
-            </ul>
-        </article>
-        <article class="footer-column">
-            <h3 class="footer-title">Quick Link</h3>
-            <ul class="footer-list">
-                <li>About</li>
-                <li>Menu</li>
-                <li>Gallery</li>
-                <li>Order</li>
-                <li>Contact US</li>
-            </ul>
-        </article>
-        <article class="footer-column">
-            <h3 class="footer-title">Contact</h3> 
-            <ul class="footer-list">
-                <li>+20 01005824568</li>
-                <li>+20 01095102728</li>
-                <li>Mahmoud.Mohammed.24117@gmail.com</li>
-            </ul>  
-        </article>
-        <article class="footer-column">
-            <h3 class="footer-title">Our Services</h3> 
-            <ul class="footer-list">
-                <li>Fast Delivery</li>
-                <li>Easy Payments</li>
-                <li>24 x 7 Service</li>
-            </ul>    
-        </article>
-    </section>
+  <section class="highlights">
+    <div class="container highlights-grid">
+      <div class="highlight-item">
+        <i class="fa-solid fa-moped"></i>
+        <div><h3>Fast delivery</h3><p>Hot food at your door in 25 - 40 minutes, tracked from our kitchen.</p></div>
+      </div>
+      <div class="highlight-item">
+        <i class="fa-solid fa-seedling"></i>
+        <div><h3>Fresh ingredients</h3><p>Produce delivered every morning and prepped to order.</p></div>
+      </div>
+      <div class="highlight-item">
+        <i class="fa-solid fa-credit-card"></i>
+        <div><h3>Easy payments</h3><p>Pay online or on delivery. No hidden fees, no surprises.</p></div>
+      </div>
+      <div class="highlight-item">
+        <i class="fa-solid fa-clock"></i>
+        <div><h3>Open 7 days</h3><p>Kitchen open from 11:00 until late, every day of the week.</p></div>
+      </div>
+    </div>
+  </section>
 
-    <hr class="footer-divider">
-    
-    <footer class="main-footer">
-        <h2>Designed by <a href="https://wa.me/201005824568" target="_blank">Eng.Mahmoud Negm</a></h2>
-    </footer>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">From our kitchen</span>
+        <h2>Our <span class="highlight">menu</span> favourites</h2>
+        <p>Six dishes our guests keep coming back for. The full menu has <span data-menu-count>19</span> dishes across five sections.</p>
+      </div>
+      <div class="dish-grid" data-featured-grid>
+        <p class="empty-state">Loading today's dishes...</p>
+      </div>
+      <div style="text-align:center;margin-top:36px">
+        <a class="btn btn-dark" href="menu.html">See the full menu <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
 
+  <section class="section section--cream">
+    <div class="container split">
+      <div class="split-art">
+        <img src="images/Food-Plate.png" alt="A plate served at Fresh Foods">
+      </div>
+      <div class="split-copy">
+        <span class="eyebrow">About us</span>
+        <h2>Why choose <span class="highlight">us?</span></h2>
+        <p>We started as a small counter on Hudson Street with one rule: cook everything as if it were for family. That has not changed. The dough rests for 24 hours, the sauces are made from scratch each morning and the grill is never rushed.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check"></i><span>Dishes cooked to order, never held under a lamp</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Vegetarian and spicy options clearly marked on every menu</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Delivery, pickup and table service from the same kitchen</span></li>
+        </ul>
+        <a class="btn btn-outline" href="about.html">More about us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Inside the restaurant</span>
+        <h2>Our <span class="highlight">gallery</span></h2>
+        <p>A look at the plates, the room and the people behind them.</p>
+      </div>
+      <div class="gallery-grid">
+        <a class="gallery-item" href="gallery.html"><img src="images/gallary_1.jpg" alt="Plated starter" loading="lazy"></a>
+        <a class="gallery-item" href="gallery.html"><img src="images/gallary_3.jpg" alt="Chef finishing a plate" loading="lazy"></a>
+        <a class="gallery-item" href="gallery.html"><img src="images/gallary_5.jpg" alt="Table service" loading="lazy"></a>
+        <a class="gallery-item" href="gallery.html"><img src="images/gallary_2.jpg" alt="Fresh ingredients" loading="lazy"></a>
+      </div>
+      <div style="text-align:center;margin-top:30px">
+        <a class="btn btn-ghost" href="gallery.html">Open the gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guest reviews</span>
+        <h2>What people <span class="highlight">say</span></h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"The lasagna is the best I have had outside of Italy, and the delivery arrived still hot. This is now our Friday routine."</p>
+          <div class="review-user">
+            <img src="images/review_1.png" alt="Eman" loading="lazy">
+            <div><strong>Eman</strong><span>Regular guest</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Booked a table for eight for a birthday. The team was quick, friendly and the mixed grill board is enormous."</p>
+          <div class="review-user">
+            <img src="images/review_2.png" alt="Khaled" loading="lazy">
+            <div><strong>Khaled</strong><span>Birthday dinner</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Ordering online took a minute and the order code made pickup painless. The cheeseburger is worth the trip on its own."</p>
+          <div class="review-user">
+            <img src="images/review_3.png" alt="Mariam" loading="lazy">
+            <div><strong>Mariam</strong><span>Ordered for pickup</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Good vegetarian choices that are actually interesting, not an afterthought. The spinach pie and the bruschetta were excellent."</p>
+          <div class="review-user">
+            <img src="images/review_4.png" alt="Youssef" loading="lazy">
+            <div><strong>Youssef</strong><span>Lunch guest</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <span class="eyebrow" style="color:#b8dd7a">Reservations</span>
+        <h2>Book a table, or let us bring dinner to you.</h2>
+        <p>Tables for one to twelve guests, seven days a week. Delivery and pickup from the same kitchen.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="reservations.html">Reserve a table</a>
+          <a class="btn btn-ghost" href="menu.html">Start an order</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Fresh Foods logo" width="40" height="40">
+        <span class="brand-text">Fresh<em>Foods</em></span>
+      </a>
+      <p>Fresh ingredients, generous plates and a kitchen that never cuts corners. Dine in, take away or order delivery.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/201005824568" aria-label="WhatsApp" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:Mahmoud.Mohammed.24117@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+201005824568" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer-list">
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-clock"></i><span>Mon - Thu: 11:00 - 23:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Fri - Sat: 11:00 - 00:00</span></li>
+        <li><i class="fa-solid fa-clock"></i><span>Sunday: 12:00 - 22:00</span></li>
+        <li><i class="fa-solid fa-moped"></i><span>Delivery until 30 minutes before closing</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <ul class="footer-list">
+        <li><i class="fa-solid fa-location-dot"></i><span>128 Hudson Street, New York, NY 10013</span></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201005824568">0100 582 4568</a></li>
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+201095102728">0109 510 2728</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:Mahmoud.Mohammed.24117@gmail.com">Mahmoud.Mohammed.24117@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span data-year>2026</span> Fresh Foods. All rights reserved.</p>
+    <p>Designed by <a href="https://wa.me/201005824568" target="_blank" rel="noopener">Eng. Mahmoud Negm</a></p>
+  </div>
+</footer>
+
+  <script src="js/dish-card.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/home.js" defer></script>
 </body>
 </html>
