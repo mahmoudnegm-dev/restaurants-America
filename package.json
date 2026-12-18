@@ -1,0 +1,28 @@
+{
+  "name": "fresh-foods-restaurant",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Fresh Foods - full-stack restaurant website with online ordering, table reservations and a protected admin dashboard.",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "export:menu": "node server/export-menu.js",
+    "test": "node tests/smoke.mjs"
+  },
+  "keywords": [
+    "restaurant",
+    "express",
+    "sqlite",
+    "full-stack"
+  ],
+  "author": "Mahmoud Mohamed Nagm",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
