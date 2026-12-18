@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin sign in - Fresh Foods</title>
+  <meta name="description" content="Fresh Foods staff sign in.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <div class="login-brand">
+      <img src="../images/logo.svg" alt="Fresh Foods logo" width="42" height="42">
+      <span>Fresh<em>Foods</em></span>
+    </div>
+    <h1>Staff sign in</h1>
+    <p>Manage the menu, orders and table reservations.</p>
+
+    <div class="alert" data-login-alert role="alert"></div>
+
+    <form data-login-form novalidate>
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" required autofocus>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Sign in</button>
+    </form>
+
+    <p class="login-foot">
+      <a href="../index.html"><i class="fa-solid fa-arrow-left"></i> Back to the website</a>
+    </p>
+  </main>
+
+  <script src="../js/api.js" defer></script>
+  <script src="../js/admin-login.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Fresh Foods admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" data-sidebar>
+      <div class="brand">
+        <img src="../images/logo.svg" alt="Fresh Foods logo" width="36" height="36">
+        <span>Fresh<em>Foods</em></span>
+      </div>
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <button type="button" data-panel-link="overview" class="is-active"><i class="fa-solid fa-gauge-high"></i> Overview</button>
+        <button type="button" data-panel-link="menu"><i class="fa-solid fa-utensils"></i> Menu items</button>
+        <button type="button" data-panel-link="orders"><i class="fa-solid fa-receipt"></i> Orders <span class="badge" data-badge-orders hidden>0</span></button>
+        <button type="button" data-panel-link="reservations"><i class="fa-regular fa-calendar-check"></i> Reservations <span class="badge" data-badge-reservations hidden>0</span></button>
+        <button type="button" data-panel-link="messages"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" data-badge-messages hidden>0</span></button>
+      </nav>
+      <div class="side-foot">
+        <a href="../index.html" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View website</a>
+        <button type="button" data-logout><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="mobile-bar">
+        <button type="button" data-sidebar-toggle><i class="fa-solid fa-bars"></i> Menu</button>
+        <span class="who"><span class="dot">FF</span><span data-admin-name>admin</span></span>
+      </div>
+
+      <header class="topbar">
+        <div>
+          <h1 data-page-title>Overview</h1>
+          <p data-page-subtitle>Today at a glance.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-outline btn-sm" type="button" data-refresh><i class="fa-solid fa-rotate"></i> Refresh</button>
+          <span class="who"><span class="dot">FF</span><span data-admin-name>admin</span></span>
+        </div>
+      </header>
+
+      <!-- overview -->
+      <section class="panel is-active" data-panel="overview">
+        <div class="stat-grid">
+          <article class="stat-card"><span class="label">Orders today</span><strong data-stat="ordersToday">0</strong><small data-stat-sub="ordersToday"></small></article>
+          <article class="stat-card"><span class="label">Revenue today</span><strong data-stat="revenueToday">$0.00</strong><small>Paid on delivery or pickup</small></article>
+          <article class="stat-card"><span class="label">Open orders</span><strong data-stat="openOrders">0</strong><small>Pending, preparing or ready</small></article>
+          <article class="stat-card"><span class="label">Reservations today</span><strong data-stat="reservationsToday">0</strong><small data-stat-sub="reservationsToday"></small></article>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-head">
+              <div><h2>Latest orders</h2><p>The six most recent tickets</p></div>
+              <button class="btn btn-outline btn-sm" type="button" data-goto="orders">All orders</button>
+            </div>
+            <div class="card-body table-wrap">
+              <table>
+                <thead><tr><th>Code</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead>
+                <tbody data-recent-orders></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-head">
+              <div><h2>Latest reservations</h2><p>Requests waiting for a table</p></div>
+              <button class="btn btn-outline btn-sm" type="button" data-goto="reservations">All bookings</button>
+            </div>
+            <div class="card-body table-wrap">
+              <table>
+                <thead><tr><th>Code</th><th>Guest</th><th>When</th><th>Status</th></tr></thead>
+                <tbody data-recent-reservations></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- menu -->
+      <section class="panel" data-panel="menu">
+        <div class="card">
+          <div class="card-head">
+            <div><h2>Menu items</h2><p data-menu-summary>Loading...</p></div>
+            <div class="filters">
+              <select data-menu-filter aria-label="Filter by category"></select>
+              <button class="btn btn-primary btn-sm" type="button" data-add-item><i class="fa-solid fa-plus"></i> Add dish</button>
+            </div>
+          </div>
+          <div class="card-body table-wrap">
+            <table>
+              <thead>
+                <tr><th>Dish</th><th>Category</th><th>Price</th><th>Available</th><th style="text-align:right">Actions</th></tr>
+              </thead>
+              <tbody data-menu-table></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- orders -->
+      <section class="panel" data-panel="orders">
+        <div class="card">
+          <div class="card-head">
+            <div><h2>Orders</h2><p>Every order placed through the website</p></div>
+            <div class="filters">
+              <select data-order-filter aria-label="Filter orders by status">
+                <option value="all">All statuses</option>
+                <option value="pending">Pending</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="preparing">Preparing</option>
+                <option value="ready">Ready</option>
+                <option value="completed">Completed</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-body table-wrap">
+            <table>
+              <thead>
+                <tr><th>Code</th><th>Customer</th><th>Items</th><th>Type</th><th>Total</th><th>Placed</th><th>Status</th></tr>
+              </thead>
+              <tbody data-orders-table></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- reservations -->
+      <section class="panel" data-panel="reservations">
+        <div class="card">
+          <div class="card-head">
+            <div><h2>Reservations</h2><p>Table requests from the website</p></div>
+            <div class="filters">
+              <select data-reservation-filter aria-label="Filter reservations by status">
+                <option value="all">All statuses</option>
+                <option value="pending">Pending</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="seated">Seated</option>
+                <option value="completed">Completed</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+          <div class="card-body table-wrap">
+            <table>
+              <thead>
+                <tr><th>Code</th><th>Guest</th><th>Date</th><th>Time</th><th>Party</th><th>Contact</th><th>Status</th></tr>
+              </thead>
+              <tbody data-reservations-table></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- messages -->
+      <section class="panel" data-panel="messages">
+        <div class="card">
+          <div class="card-head">
+            <div><h2>Messages</h2><p>Contact form submissions</p></div>
+          </div>
+          <div class="card-body" data-messages-list></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- dish modal -->
+  <div class="modal" data-item-modal role="dialog" aria-modal="true" aria-labelledby="item-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="item-modal-title" data-item-modal-title>Add dish</h2>
+        <button class="modal-close" type="button" data-item-modal-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form data-item-form novalidate>
+        <div class="modal-body">
+          <div class="alert" data-item-alert role="alert"></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="item-name">Dish name</label>
+              <input id="item-name" name="name" type="text" required maxlength="80" placeholder="Classic Cheeseburger">
+            </div>
+            <div class="field">
+              <label for="item-category">Category</label>
+              <select id="item-category" name="category_id" required></select>
+            </div>
+            <div class="field">
+              <label for="item-price">Price (USD)</label>
+              <input id="item-price" name="price" type="number" step="0.5" min="0.5" max="500" required placeholder="13.50">
+            </div>
+            <div class="field full">
+              <label for="item-description">Description</label>
+              <textarea id="item-description" name="description" maxlength="400" placeholder="What is in the dish?"></textarea>
+            </div>
+            <div class="field full">
+              <label for="item-image">Image path or URL</label>
+              <input id="item-image" name="image" type="text" required maxlength="300" placeholder="images/buger.jpg">
+              <small>Use a file from the images folder, for example images/pizza.jpg</small>
+            </div>
+            <div class="field">
+              <label for="item-badge">Badge (optional)</label>
+              <input id="item-badge" name="badge" type="text" maxlength="30" placeholder="Best seller">
+            </div>
+            <div class="field">
+              <label>Visibility</label>
+              <label class="check-row"><input type="checkbox" name="is_available" checked> Available to order</label>
+              <label class="check-row"><input type="checkbox" name="is_featured"> Show on the home page</label>
+            </div>
+          </div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-outline" type="button" data-item-modal-close>Cancel</button>
+          <button class="btn btn-primary" type="submit" data-item-submit>Save dish</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/api.js" defer></script>
+  <script src="../js/admin.js" defer></script>
+</body>
+</html>
