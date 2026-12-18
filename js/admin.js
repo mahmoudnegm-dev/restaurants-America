@@ -666,9 +666,13 @@
         loadCategories().then(loadOverview);
       })
       .catch(function (error) {
-        if (error && error.status !== 401) {
-          toast('Could not reach the API. Is the server running?', 'error');
-        }
+        if (error && error.status === 401) return;
+        toast(
+          error && error.code === 'no-api'
+            ? 'The dashboard needs the Node API. Run "npm start" and open http://localhost:3000/admin/.'
+            : 'Could not reach the API. Is the server running?',
+          'error'
+        );
       });
 
     document.querySelectorAll('[data-panel-link]').forEach(function (button) {

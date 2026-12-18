@@ -40,7 +40,7 @@
         })
         .catch(function (error) {
           var message = error && error.message ? error.message : 'Sign in failed.';
-          if (error && (error.status === 404 || error.status === 405)) {
+          if (error && (error.code === 'no-api' || error.status === 404 || error.status === 405 || error.status === 501)) {
             message = 'The admin dashboard needs the Node API. Run "npm start" and open http://localhost:3000/admin/.';
           }
           showError(message);

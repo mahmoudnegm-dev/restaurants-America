@@ -19,6 +19,14 @@
       config.body = JSON.stringify(config.body);
     }
     return fetch(apiUrl(path), config).then(function (response) {
+      var contentType = response.headers.get('content-type') || '';
+      if (contentType.indexOf('application/json') === -1) {
+        // A static host (GitHub Pages) answers with an HTML page, not our API.
+        var missing = new Error('The ordering API is not available on this host.');
+        missing.status = response.status;
+        missing.code = 'no-api';
+        throw missing;
+      }
       return response
         .json()
         .catch(function () {

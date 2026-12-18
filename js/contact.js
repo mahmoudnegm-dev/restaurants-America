@@ -37,7 +37,7 @@
         })
         .catch(function (error) {
           var message = error && error.message ? error.message : 'We could not send your message.';
-          if (error && (error.status === 404 || error.status === 405)) {
+          if (error && (error.code === 'no-api' || error.status === 404 || error.status === 405 || error.status === 501)) {
             message =
               'Messages need the Node API. On the static GitHub Pages preview the form is shown, but messages are stored only when the server is running (npm start).';
           }
