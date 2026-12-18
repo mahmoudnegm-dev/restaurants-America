@@ -99,8 +99,21 @@ function buildMenuPayload(db) {
 /** Writes data/menu.json - the snapshot the front end falls back to on static hosting. */
 function exportMenuJson(db) {
   const target = path.join(ROOT, 'data', 'menu.json');
+  const payload = buildMenuPayload(db);
+
+  // Keep the committed snapshot stable: only rewrite it when the menu itself
+  // changed, so a plain server start never leaves the working tree dirty.
+  try {
+    const current = JSON.parse(fs.readFileSync(target, 'utf8'));
+    if (JSON.stringify(current.categories) === JSON.stringify(payload.categories)) {
+      return target;
+    }
+  } catch {
+    /* first export */
+  }
+
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, JSON.stringify(buildMenuPayload(db), null, 2) + '\n');
+  fs.writeFileSync(target, JSON.stringify(payload, null, 2) + '\n');
   return target;
 }
 
