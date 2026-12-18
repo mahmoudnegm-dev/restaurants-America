@@ -49,7 +49,7 @@ const ITEMS = [
     category: 'sandwiches',
     name: 'Beef Hot Dogs',
     description:
-      'Two grilled beef sausages, caramelised onions, mustard and crispy shallots in soft buns.',
+      'Two grilled beef sausages, caramelized onions, mustard and crispy shallots in soft buns.',
     price: 10.0,
     image: 'images/Hot_dog.jpg',
     badge: null,
@@ -70,7 +70,7 @@ const ITEMS = [
     category: 'pizza-pasta',
     name: 'Garden Veggie Pizza',
     description:
-      'Tomato base, mozzarella, courgette, red onion, mushrooms and fresh basil. Vegetarian.',
+      'Tomato base, mozzarella, zucchini, red onion, mushrooms and fresh basil. Vegetarian.',
     price: 12.5,
     image: 'images/gallary_5.jpg',
     badge: 'Vegetarian',

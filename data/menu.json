@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:55:02.822Z",
+  "updatedAt": "2026-12-18T20:27:35.139Z",
   "categories": [
     {
       "id": 1,
@@ -44,7 +44,7 @@
           "id": 4,
           "category_id": 1,
           "name": "Beef Hot Dogs",
-          "description": "Two grilled beef sausages, caramelised onions, mustard and crispy shallots in soft buns.",
+          "description": "Two grilled beef sausages, caramelized onions, mustard and crispy shallots in soft buns.",
           "price": 10,
           "image": "images/Hot_dog.jpg",
           "badge": null,
@@ -74,7 +74,7 @@
           "id": 6,
           "category_id": 2,
           "name": "Garden Veggie Pizza",
-          "description": "Tomato base, mozzarella, courgette, red onion, mushrooms and fresh basil. Vegetarian.",
+          "description": "Tomato base, mozzarella, zucchini, red onion, mushrooms and fresh basil. Vegetarian.",
           "price": 12.5,
           "image": "images/gallary_5.jpg",
           "badge": "Vegetarian",
