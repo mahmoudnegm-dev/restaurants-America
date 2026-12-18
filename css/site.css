@@ -1787,6 +1787,15 @@ ul {
     font-size: 15px;
   }
 
+  .dish-top {
+    flex-wrap: wrap;
+    gap: 2px 10px;
+  }
+
+  .dish-price {
+    font-size: 15px;
+  }
+
   .dish-desc {
     font-size: 12.5px;
   }

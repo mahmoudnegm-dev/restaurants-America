@@ -121,10 +121,10 @@ try {
     method: 'POST',
     body: {
       name: 'Smoke Test Guest',
-      phone: '+1 212 555 0148',
+      phone: '010 2345 6789',
       email: 'smoke@example.com',
       fulfilment: 'delivery',
-      address: '55 Test Street, New York',
+      address: '12 Baghdad Street, Heliopolis, Cairo',
       notes: 'Leave at the door',
       items: [
         { id: burger.id, quantity: 2 },
@@ -137,12 +137,32 @@ try {
   check('order is created', order.status === 201 && Boolean(orderBody.reference), `status ${order.status}`);
   check('order reference looks right', /^FF-[A-Z0-9]{6}$/.test(orderBody.reference || ''), orderBody.reference);
   check('server recomputes the subtotal', orderBody.subtotal === expectedSubtotal, `${orderBody.subtotal} vs ${expectedSubtotal}`);
-  check('delivery fee applied under $50', orderBody.delivery_fee === 4.99, String(orderBody.delivery_fee));
-  check('tax is 8.875%', orderBody.tax === Math.round(expectedSubtotal * 0.08875 * 100) / 100);
+  check('delivery fee of EGP 25 under EGP 500', orderBody.delivery_fee === 25, String(orderBody.delivery_fee));
   check(
-    'total = subtotal + delivery + tax',
-    Math.abs(orderBody.total - (orderBody.subtotal + orderBody.delivery_fee + orderBody.tax)) < 0.011,
+    'VAT of 14% is included in the prices',
+    orderBody.tax === Math.round((expectedSubtotal * 0.14) / 1.14 * 100) / 100,
+    String(orderBody.tax)
+  );
+  check(
+    'total = subtotal + delivery (VAT already inside the prices)',
+    Math.abs(orderBody.total - (orderBody.subtotal + orderBody.delivery_fee)) < 0.011,
     String(orderBody.total)
+  );
+
+  const bigOrder = await request('/api/orders', {
+    method: 'POST',
+    body: {
+      name: 'Big Order Guest',
+      phone: '010 2345 6789',
+      fulfilment: 'delivery',
+      address: '12 Baghdad Street, Heliopolis, Cairo',
+      items: [{ id: burger.id, quantity: 3 }]
+    }
+  });
+  check(
+    'delivery is free from EGP 500',
+    bigOrder.status === 201 && bigOrder.data.order.delivery_fee === 0,
+    String(bigOrder.data.order.delivery_fee)
   );
 
   const lookup = await request(`/api/orders/${orderBody.reference}`);
@@ -163,7 +183,7 @@ try {
     body: {
       name: 'Smoke Test Guest',
       email: 'smoke@example.com',
-      phone: '+1 212 555 0199',
+      phone: '010 9510 2728',
       date,
       time: '19:00',
       guests: 4,
@@ -289,8 +309,9 @@ try {
   check('admin can delete a dish', removed.status === 200);
 
   const orders = await request('/api/admin/orders', { cookie });
-  check('admin sees the order with its lines', orders.status === 200 && orders.data.orders[0].items.length === 2);
-  const orderId = orders.data.orders[0].id;
+  const listed = (orders.data.orders || []).find((entry) => entry.reference === orderBody.reference);
+  check('admin sees the order with its lines', orders.status === 200 && Boolean(listed) && listed.items.length === 2);
+  const orderId = listed.id;
   const patched = await request(`/api/admin/orders/${orderId}`, {
     method: 'PATCH',
     cookie,

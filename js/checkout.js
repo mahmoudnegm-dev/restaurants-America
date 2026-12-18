@@ -47,20 +47,20 @@
       var totals = window.FFCart.totals(currentFulfilment());
       totalsRoot.innerHTML = '';
       var rows = [
-        ['Subtotal', totals.subtotal],
-        [fulfilment === 'pickup' ? 'Pickup' : 'Delivery', totals.delivery],
-        ['Tax (8.875%)', totals.tax]
+        { label: 'Subtotal', value: totals.subtotal },
+        { label: fulfilment === 'pickup' ? 'Pickup' : 'Delivery', value: totals.delivery, free: true },
+        { label: 'VAT (14%) included', value: totals.tax }
       ];
-      rows.forEach(function (pair) {
-        var row = document.createElement('div');
-        row.className = 'summary-line';
+      rows.forEach(function (row) {
+        var line = document.createElement('div');
+        line.className = 'summary-line';
         var label = document.createElement('span');
-        label.textContent = pair[0];
+        label.textContent = row.label;
         var value = document.createElement('strong');
-        value.textContent = pair[1] === 0 && pair[0] !== 'Subtotal' ? 'Free' : window.FF.money(pair[1]);
-        row.appendChild(label);
-        row.appendChild(value);
-        totalsRoot.appendChild(row);
+        value.textContent = row.free && row.value === 0 ? 'Free' : window.FF.money(row.value);
+        line.appendChild(label);
+        line.appendChild(value);
+        totalsRoot.appendChild(line);
       });
       var total = document.createElement('div');
       total.className = 'summary-total';

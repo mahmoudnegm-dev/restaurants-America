@@ -80,7 +80,10 @@
   }
 
   function money(value) {
-    return '$' + Number(value || 0).toFixed(2);
+    var amount = Math.round(Number(value || 0) * 100) / 100;
+    var parts = amount.toFixed(2).split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return 'EGP ' + (parts[1] === '00' ? parts[0] : parts[0] + '.' + parts[1]);
   }
 
   window.FF = {

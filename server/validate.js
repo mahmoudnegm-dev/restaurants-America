@@ -87,7 +87,7 @@ function isoDate(value, { field = 'Date', allowToday = true } = {}) {
   return raw;
 }
 
-function timeSlot(value, { field = 'Time', open = '11:00', close = '22:30' } = {}) {
+function timeSlot(value, { field = 'Time', open = '12:00', close = '23:00' } = {}) {
   const raw = String(value || '').trim();
   if (!/^\d{2}:\d{2}$/.test(raw)) throw new ValidationError(`${field} must use the HH:MM format.`);
   const [hours, minutes] = raw.split(':').map(Number);

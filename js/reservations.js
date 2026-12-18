@@ -21,7 +21,7 @@
     var horizon = new Date(today.getTime() + 120 * 24 * 60 * 60 * 1000);
     dateInput.max = iso(horizon);
 
-    for (var minutes = 11 * 60; minutes <= 22 * 60 + 30; minutes += 30) {
+    for (var minutes = 12 * 60; minutes <= 23 * 60; minutes += 30) {
       var h = String(Math.floor(minutes / 60)).padStart(2, '0');
       var m = String(minutes % 60).padStart(2, '0');
       var option = document.createElement('option');

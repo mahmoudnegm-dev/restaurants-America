@@ -9,9 +9,9 @@ const { buildMenuPayload } = require('./seed');
 
 const router = express.Router();
 
-const TAX_RATE = 0.08875; // demo sales tax
-const DELIVERY_FEE_CENTS = 499;
-const FREE_DELIVERY_FROM_CENTS = 5000;
+const VAT_RATE = 0.14; // Egyptian VAT, already included in the menu prices
+const DELIVERY_FEE_CENTS = 2500;
+const FREE_DELIVERY_FROM_CENTS = 50000;
 const MAX_TABLES_PER_SLOT = 8;
 
 const ORDER_STATUSES = ['pending', 'confirmed', 'preparing', 'ready', 'completed', 'cancelled'];
@@ -120,8 +120,9 @@ router.post(
 
     const deliveryCents =
       fulfilment === 'delivery' && subtotalCents < FREE_DELIVERY_FROM_CENTS ? DELIVERY_FEE_CENTS : 0;
-    const taxCents = Math.round(subtotalCents * TAX_RATE);
-    const totalCents = subtotalCents + deliveryCents + taxCents;
+    // Prices include VAT, so the tax is reported for the books and not added again.
+    const taxCents = Math.round((subtotalCents * VAT_RATE) / (1 + VAT_RATE));
+    const totalCents = subtotalCents + deliveryCents;
 
     const ref = uniqueReference(db, 'orders', 'FF');
 

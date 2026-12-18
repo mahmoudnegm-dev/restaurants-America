@@ -3,9 +3,9 @@
   'use strict';
 
   var KEY = 'ff_cart_v1';
-  var DELIVERY_FEE = 4.99;
-  var FREE_DELIVERY_FROM = 50;
-  var TAX_RATE = 0.08875;
+  var DELIVERY_FEE = 25;
+  var FREE_DELIVERY_FROM = 500;
+  var VAT_RATE = 0.14; // Egyptian VAT, already included in the menu prices
   var listeners = [];
 
   function read() {
@@ -83,17 +83,18 @@
     }, 0);
     var delivery =
       fulfilment === 'pickup' ? 0 : subtotal >= FREE_DELIVERY_FROM || subtotal === 0 ? 0 : DELIVERY_FEE;
-    var tax = Math.round(subtotal * TAX_RATE * 100) / 100;
+    // Menu prices already include VAT, so the VAT is reported, not added on top.
+    var tax = Math.round((subtotal * 100 * VAT_RATE) / (1 + VAT_RATE)) / 100;
     return {
       subtotal: Math.round(subtotal * 100) / 100,
       delivery: delivery,
       tax: tax,
-      total: Math.round((subtotal + delivery + tax) * 100) / 100
+      total: Math.round((subtotal + delivery) * 100) / 100
     };
   }
 
   function money(value) {
-    return window.FF ? window.FF.money(value) : '$' + Number(value).toFixed(2);
+    return window.FF ? window.FF.money(value) : 'EGP ' + Number(value).toFixed(2);
   }
 
   function renderBadge(lines) {
@@ -237,7 +238,7 @@
     row.innerHTML = '<span>Subtotal</span><span>' + money(totals.subtotal) + '</span>';
     var note = document.createElement('p');
     note.className = 'form-note';
-    note.textContent = 'Delivery is $4.99, free from $50. Tax and the final total are shown at checkout.';
+    note.textContent = 'Delivery is EGP 25, free from EGP 500. All prices include 14% VAT.';
     var checkout = document.createElement('a');
     checkout.className = 'btn btn-primary btn-block';
     checkout.href = 'checkout.html';

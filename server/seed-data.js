@@ -3,7 +3,7 @@
 /**
  * Initial menu. Every dish uses a photo that ships with the repository in
  * /images, so the demo has no external image dependencies.
- * Prices are in USD.
+ * Prices are in Egyptian pounds (EGP) and include 14% VAT.
  */
 
 const CATEGORIES = [
@@ -20,7 +20,7 @@ const ITEMS = [
     name: 'Classic Cheeseburger',
     description:
       '180g beef patty, aged cheddar, lettuce, tomato, pickles and our signature burger sauce in a toasted brioche bun.',
-    price: 13.5,
+    price: 185,
     image: 'images/buger.jpg',
     badge: 'Best seller',
     is_featured: 1
@@ -30,7 +30,7 @@ const ITEMS = [
     name: 'Club Sandwich',
     description:
       'Triple-decker with roast chicken, smoked turkey, bacon, egg and tomato. Served with skin-on fries.',
-    price: 14.0,
+    price: 175,
     image: 'images/gallary_1.jpg',
     badge: null,
     is_featured: 0
@@ -40,7 +40,7 @@ const ITEMS = [
     name: 'Grilled Chicken Sandwich',
     description:
       'Marinated chicken breast, melted cheese, lettuce and tomato in a soft roll, with a side of house sauce.',
-    price: 12.5,
+    price: 165,
     image: 'images/sandwich.jpg',
     badge: null,
     is_featured: 0
@@ -50,7 +50,7 @@ const ITEMS = [
     name: 'Beef Hot Dogs',
     description:
       'Two grilled beef sausages, caramelized onions, mustard and crispy shallots in soft buns.',
-    price: 10.0,
+    price: 145,
     image: 'images/Hot_dog.jpg',
     badge: null,
     is_featured: 0
@@ -61,7 +61,7 @@ const ITEMS = [
     name: 'House Pizza',
     description:
       'San Marzano tomato, fior di latte mozzarella, peppers, olives and oregano on a 24-hour dough.',
-    price: 13.0,
+    price: 195,
     image: 'images/pizza.jpg',
     badge: null,
     is_featured: 1
@@ -71,7 +71,7 @@ const ITEMS = [
     name: 'Garden Veggie Pizza',
     description:
       'Tomato base, mozzarella, zucchini, red onion, mushrooms and fresh basil. Vegetarian.',
-    price: 12.5,
+    price: 175,
     image: 'images/gallary_5.jpg',
     badge: 'Vegetarian',
     is_featured: 0
@@ -81,7 +81,7 @@ const ITEMS = [
     name: 'Beef Lasagna',
     description:
       'Layered pasta, slow-cooked beef ragu, bechamel and mozzarella, baked to order in its own dish.',
-    price: 17.0,
+    price: 225,
     image: 'images/lasagna.webp',
     badge: 'Chef pick',
     is_featured: 1
@@ -91,7 +91,7 @@ const ITEMS = [
     name: 'Chicken Penne',
     description:
       'Penne in a spiced tomato sauce with grilled chicken, chilli flakes and parmesan.',
-    price: 15.5,
+    price: 185,
     image: 'images/pasta.jpg',
     badge: 'Spicy',
     is_featured: 0
@@ -102,7 +102,7 @@ const ITEMS = [
     name: 'Chicken Biryani',
     description:
       'Basmati rice layered with spiced chicken, saffron, fried onion and mint raita on the side.',
-    price: 18.5,
+    price: 210,
     image: 'images/biryani.webp',
     badge: 'Spicy',
     is_featured: 1
@@ -112,7 +112,7 @@ const ITEMS = [
     name: 'Garden Chicken Salad',
     description:
       'Grilled chicken, mixed leaves, roasted peppers, olives and cherry tomatoes with a lemon dressing.',
-    price: 14.5,
+    price: 160,
     image: 'images/Food-Plate.png',
     badge: 'Fresh',
     is_featured: 1
@@ -123,7 +123,7 @@ const ITEMS = [
     name: 'Pancake Stack',
     description:
       'Three thick pancakes layered with vanilla cream, finished with caramel and toasted nuts.',
-    price: 8.5,
+    price: 95,
     image: 'images/cake.jpg',
     badge: 'Best seller',
     is_featured: 1
@@ -133,7 +133,7 @@ const ITEMS = [
     name: 'Berry Pancakes',
     description:
       'Buttermilk pancakes with mixed berries, icing sugar and maple syrup on the side.',
-    price: 9.0,
+    price: 95,
     image: 'images/gallary_6.jpg',
     badge: null,
     is_featured: 0
@@ -143,7 +143,7 @@ const ITEMS = [
     name: 'Chocolate Chip Muffin',
     description:
       'Baked every morning, loaded with dark chocolate chips. Served warm from the oven.',
-    price: 4.5,
+    price: 55,
     image: 'images/Spanchi.jpg',
     badge: 'Vegetarian',
     is_featured: 0
@@ -153,7 +153,7 @@ const ITEMS = [
     name: 'Chocolate Cupcakes',
     description:
       'Two chocolate cupcakes with cocoa sponge and a swirl of chocolate buttercream.',
-    price: 6.0,
+    price: 70,
     image: 'images/gallary_3.jpg',
     badge: null,
     is_featured: 0
@@ -163,7 +163,7 @@ const ITEMS = [
     name: 'Vanilla Cupcakes',
     description:
       'Two vanilla cupcakes with blue buttercream, made fresh in our pastry kitchen.',
-    price: 6.0,
+    price: 70,
     image: 'images/gallary_2.jpg',
     badge: 'Vegetarian',
     is_featured: 0
@@ -173,7 +173,7 @@ const ITEMS = [
     name: 'Vanilla Bean Ice Cream',
     description:
       'Three scoops of Madagascan vanilla bean ice cream with a warm berry compote.',
-    price: 6.5,
+    price: 75,
     image: 'images/ice_cream.jpg',
     badge: 'Vegetarian',
     is_featured: 0
@@ -183,7 +183,7 @@ const ITEMS = [
     name: 'Dark Chocolate Truffles',
     description:
       'A plate of hand-rolled 70% chocolate truffles - the perfect finish with an espresso.',
-    price: 7.5,
+    price: 85,
     image: 'images/chocolate.jpg',
     badge: 'Vegetarian',
     is_featured: 0
@@ -194,7 +194,7 @@ const ITEMS = [
     name: 'Fresh Juice Trio',
     description:
       'Three glasses of juice pressed to order - orange, mango and mixed berry. No added sugar.',
-    price: 6.0,
+    price: 90,
     image: 'images/juse.jpg',
     badge: 'Fresh',
     is_featured: 0
@@ -204,7 +204,7 @@ const ITEMS = [
     name: 'Iced Chocolate Shake',
     description:
       'Cold chocolate milk blended with vanilla ice cream and finished with cocoa dust.',
-    price: 5.0,
+    price: 75,
     image: 'images/chocolate_Drink.jpg',
     badge: null,
     is_featured: 0
